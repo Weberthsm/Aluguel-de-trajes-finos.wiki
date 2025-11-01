@@ -25,6 +25,7 @@
 | **CA01.1** | **DADO** que um administrador está logado<br>**QUANDO** ele cadastrar um novo usuário<br>**ENTÃO** o sistema deve validar se o login já existe |
 | **CA01.2** | **DADO** que um administrador cria um usuário<br>**QUANDO** o usuário criado for acessar o sistema<br>**ENTÃO** o sistema deve exigir login e senha obrigatórios |
 | **CA01.3** | **DADO** que um usuário foi desativado<br>**QUANDO** ele tentar acessar o sistema<br>**ENTÃO** o sistema deve negar o login |
+| CA01.3 | DADO que um usuário não é administrador<br>QUANDO ele tentar cadastrar um novo usuário<br>ENTÃO o sistema deve negar a operação e exibir mensagem "Apenas administradores podem cadastrar usuários"|
 
 
 
