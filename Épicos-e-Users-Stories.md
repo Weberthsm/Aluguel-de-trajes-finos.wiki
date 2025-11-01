@@ -20,9 +20,9 @@
 - Usuários inativos não podem fazer login.  
 
 **Critérios de Aceitação (formato BDD)**  
-- **Dado** que um administrador está logado, **quando** ele cadastrar um novo usuário, **então** o sistema deve validar se o login já existe.  
-- **Dado** que um administrador cria um usuário, **quando** ele salva o cadastro, **então** o sistema deve exigir login e senha obrigatórios.  
-- **Dado** que um usuário foi desativado, **quando** ele tentar acessar o sistema, **então** o sistema deve negar o login.  
+**CA01.1** - **Dado** que um administrador está logado, **quando** ele cadastrar um novo usuário, **então** o sistema deve validar se o login já existe.  
+**CA01.2** - **Dado** que um administrador cria um usuário, **quando** ele salva o cadastro, **então** o sistema deve exigir login e senha obrigatórios.  
+**CA01.3** - **Dado** que um usuário foi desativado, **quando** ele tentar acessar o sistema, **então** o sistema deve negar o login.  
 
 ---
 
