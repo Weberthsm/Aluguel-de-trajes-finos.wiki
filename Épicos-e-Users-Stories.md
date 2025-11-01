@@ -106,6 +106,7 @@
 - Permite gravar um valor pago mesmo marcado como "Não Quitado".  
 - Não pode marcar “Quitado” sem forma de pagamento definida.
 - Não pode marcar "Quitado" sem informar um valor pago.  
+- Um cliente inativo não pode ser selecionado em um pedido. 
 
 **Critérios de Aceitação**  
 
