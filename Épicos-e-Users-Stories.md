@@ -53,7 +53,7 @@
 **Critérios de Aceitação**  
 | Critério | Descrição |
 |-----------|------------|
-| **CA02.1** | **DADO** que um atendente ou administrador está logado<br>**QUANDO** cadastrar um cliente<br>**ENTÃO** o sistema deve validar formato de CPF/CNPJ, CEP e telefone |
+| **CA02.1** | **DADO** que um atendente ou administrador está logado<br>**QUANDO** cadastrar ou editar um cliente<br>**ENTÃO** o sistema deve validar formato de CPF/CNPJ, CEP e telefone |
 | **CA02.2** | **DADO** que um cliente possui pedidos anteriores<br>**QUANDO** ele for acessado<br>**ENTÃO** o sistema deve exibir seus três últimos pedidos |
 | **CA02.3** | **DADO** que há vários clientes cadastrados<br>**QUANDO** o usuário buscar por nome, CPF ou CNPJ<br>**ENTÃO** o sistema deve retornar os resultados correspondentes |
 
