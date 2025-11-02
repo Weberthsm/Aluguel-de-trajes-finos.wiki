@@ -166,16 +166,20 @@ Cadastrar vestido feminino longo
 Cadastrar acessório feminino (bolsa)
 
   Dado que eu tenho as informações de uma bolsa feminina com os seguintes dados:
+
     | category   | gender  | type  | name              | cor     | marca  | classification |
     | Acessórios | Feminino| Bolsa | Clutch Dourada    | Dourado | Luxo   | Adulto         |
+
   Quando eu enviar os dados para o sistema
   Então o sistema deve cadastrar a bolsa com sucesso e retornar os dados da bolsa cadastrada
 
  Cadastrar calça masculina
 
   Dado que eu tenho as informações de uma calça masculina com os seguintes dados:
+
     | category   | gender   | type   | name               | tamanho | cor   | tipoTecido | classification |
     | Roupas     | Masculino| Calça  | Calça Social Preta  | 42      | Preto | Gabardine  | Adulto         |
+
   Quando eu enviar os dados para o sistema
   Então o sistema deve cadastrar a calça com sucesso e retornar os dados da calça cadastrada
 
@@ -213,7 +217,7 @@ do produto.
 
 
   Quando enviar os filtros Roupas, Feminino, Vestido e Azul 
-  Então o sistema deve retornar os dados do vestido correspondente
+  Então o sistema deve retornar os dados do vestido correspondente(1)
 
 ---
 
@@ -224,14 +228,18 @@ do produto.
 ### **US04.01 – Cadastrar Pedido**  
 **Critério de Prioridade:** 🔴 Alta  
 **Descrição:**  
-Como atendente, quero cadastrar um pedido de locação com informações de cliente, produtos e pagamento, para gerenciar o processo de aluguel.  
+Como atendente ou administrador, quero cadastrar um pedido de locação com informações de cliente, produtos e pagamento, para gerenciar o processo de aluguel.  
 
 **Regras de Negócio**  
 - O número do pedido é gerado automaticamente.  
-- O valor pago deve ser maior que zero.  
-- Não pode marcar “Quitado” sem forma de pagamento.  
+- O valor pago deve ser maior que zero, quando informado.
+- Permite gravar um valor pago mesmo marcado como "Não Quitado".  
+- Não pode marcar “Quitado” sem forma de pagamento definida.
+- Não pode marcar "Quitado" sem informar um valor pago.
+- Um cliente inativo não pode ser selecionado em um pedido. 
+- Deve registrar: nome do pedido, cliente, data do evento, data de retirada, produtos, ajustes para cada produto, se houver ajustes a serem informados;  observações gerais do pedido, se houver; valor pago e forma de pagamento.
 
-**Critérios de Aceitação (formato BDD)**  
+**Critérios de Aceitação**  
 - **Dado** que o atendente preenche todos os campos, **quando** salvar, **então** o sistema deve criar o pedido com número automático.  
 - **Dado** que o valor é inválido, **quando** tentar salvar, **então** o sistema deve impedir a gravação e exibir mensagem.  
 
@@ -240,12 +248,19 @@ Como atendente, quero cadastrar um pedido de locação com informações de clie
 ### **US04.02 – Alterar Status do Pedido**  
 **Critério de Prioridade:** 🔴 Alta  
 **Descrição:**  
-Como atendente, quero alterar o status de um pedido, para acompanhar o andamento da locação.  
+Como atendente ou administrador, quero alterar o status de um pedido, para acompanhar o andamento da locação.  
 
 **Regras de Negócio**  
-- Status válidos: Pedido cadastrado, Na costura, Fazendo, Entregar para o cliente, Entregue, Devolvido, Cancelado.  
-- Pedido quitado não pode ser cancelado.  
+- Status válidos: Pedido cadastrado, Na costura, Entregar para o cliente, Entregue, Devolvido, Cancelado.  
+- “Pedido cadastrado”, Estado inicial do pedido.
+- "Na costura", O pedido é entregue para alfaiate.
+- Entregar para o cliente”, Estado que foi definido pelo alfaiate mas que o atendente também pode selecionar.
+- “Entregue para o cliente” verifica se o pedido está quitado. Se entrega sem quitação, registrar no pedido “Combinado pagar na devolução” (não editável).  
 - Entregas sem quitação registram “Combinado pagar na devolução”.  
+- “Devolvido pelo cliente”, Quando o cliente devolve os produtos alugados. É obrigatório o pedido estar quitado.
+- Pedido cancelado, o cliente desistiu do pedido.
+- Pedido quitado não pode ser cancelado.
+- pedido com valor pago informado mas com status "não quitado" podem ser marcados como cancelado.
 
 **Critérios de Aceitação (formato BDD)**  
 - **Dado** que o pedido não está quitado, **quando** o atendente tentar marcar como entregue, **então** o sistema deve solicitar confirmação.  
@@ -261,7 +276,7 @@ Como administrador ou atendente, quero visualizar a auditoria dos pedidos, para 
 **Regras de Negócio**  
 - Deve registrar data, hora e usuário de todas as alterações.  
 
-**Critérios de Aceitação (formato BDD)**  
+**Critérios de Aceitação **  
 - **Dado** que um pedido é alterado, **quando** o sistema salva, **então** deve registrar a ação na auditoria.  
 - **Dado** que o administrador consulta o pedido, **quando** abrir a aba de auditoria, **então** deve ver o histórico completo.  
 
@@ -279,7 +294,7 @@ Como alfaiate, quero visualizar os pedidos designados a mim, para acompanhar os 
 **Regras de Negócio**  
 - Exibir apenas pedidos com status “Na costura” ou “Fazendo”.  
 
-**Critérios de Aceitação (formato BDD)**  
+**Critérios de Aceitação**  
 - **Dado** que o alfaiate está logado, **quando** acessar seus pedidos, **então** o sistema deve listar apenas os designados a ele com os status corretos.  
 
 ---
