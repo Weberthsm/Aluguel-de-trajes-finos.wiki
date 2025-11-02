@@ -198,21 +198,20 @@ do produto.
 - **Dado** que há produtos cadastrados, **quando** aplicar filtros, **então** o sistema deve retornar apenas os resultados correspondentes.  
 
  Dado que tem as informações de um vestido feminino longo com os seguintes dados:
-| # | category   | gender   | type     | subtype | name                       | modelo     | tamanho | cor      | corte       | tipoTecido | marca      | classification |
+| # | category | gender | type | subtype | name | modelo | tamanho | cor | corte | tipoTecido | marca | classification |
 |---|-------------|-----------|----------|----------|-----------------------------|-------------|----------|----------|-------------|-------------|--------------|
-| 1 | Roupas      | Feminino  | Vestido  | Longo    | Vestido Azul Elegante       | Sereia      | —        | Azul     | Saia solta  | —           | —            | Adulto         |
-| 2 | Roupas      | Feminino  | Vestido  | Curto    | Vestido Vermelho Festa      | Evasê       | —        | Vermelho | Acinturado  | —           | —            | Adulto         |
-| 3 | Roupas      | Feminino  | Vestido  | Midi     | Vestido Floral Primavera    | Trapézio    | —        | Floral   | Reto        | —           | —            | Adulto         |
-| 4 | Roupas      | Masculino | Calça    | —        | Calça Social Preta          | —           | 42       | Preto    | —           | Gabardine   | —            | Adulto         |
-| 5 | Roupas      | Masculino | Calça    | —        | Calça Jeans Azul Escuro     | —           | 44       | Azul     | Reta        | Jeans       | —            | Adulto         |
-| 6 | Roupas      | Masculino | Calça    | —        | Calça Chino Bege            | —           | 40       | Bege     | Slim        | Sarja       | —            | Adulto         |
-| 7 | Acessórios  | Feminino  | Bolsa    | —        | Clutch Dourada              | —           | —        | Dourado  | —           | —           | Luxo         | Adulto         |
-| 8 | Acessórios  | Feminino  | Bolsa    | —        | Bolsa Tote Preta Clássica   | —           | —        | Preto    | —           | Elegance    | Luxo         | Adulto         |
-| 9 | Acessórios  | Feminino  | Bolsa    | —        | Bolsa Transversal Nude      | —           | —        | Nude     | —           | UrbanChic   | Luxo         | Adulto         |
+| 1 | Roupas | Feminino | Vestido | Longo | Vestido Azul Elegante | Sereia | — | Azul | Saia solta | — | — | Adulto |
+| 2 | Roupas | Feminino | Vestido | Curto | Vestido Vermelho Festa | Evasê | — | Vermelho | Acinturado | — | — | Adulto |
+| 3 | Roupas | Feminino | Vestido | Midi | Vestido Floral Primavera | Trapézio | — | Floral | Reto | — | — | Adulto |
+| 4 | Roupas | Masculino | Calça | — | Calça Social Preta | — | 42 | Preto | — | Gabardine | — | Adulto |
+| 5 | Roupas | Masculino | Calça | — | Calça Jeans Azul Escuro | — | 44 | Azul | Reta | Jeans | — | Adulto |
+| 6 | Roupas | Masculino | Calça | — | Calça Chino Bege | — | 40 | Bege | Slim | Sarja | — | Adulto |
+| 7 | Acessórios | Feminino | Bolsa | — | Clutch Dourada | — | — | Dourado | — | — | Luxo | Adulto |
+| 8 | Acessórios | Feminino | Bolsa | — | Bolsa Tote Preta Clássica | — | — | Preto | — | Elegance | Luxo | Adulto |
+| 9 | Acessórios | Feminino | Bolsa | — | Bolsa Transversal Nude | — | — | Nude | — | UrbanChic | Luxo | Adulto |
 
 
-
-  Quando enviar os filtros Roupas, Feminino, Vestido e cor
+  Quando enviar os filtros Roupas, Feminino, Vestido e Azul 
   Então o sistema deve retornar os dados do vestido correspondente
 
 ---
