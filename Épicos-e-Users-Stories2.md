@@ -197,7 +197,8 @@ do produto.
 **Critérios de Aceitação**  
 - **Dado** que há produtos cadastrados, **quando** aplicar filtros, **então** o sistema deve retornar apenas os resultados correspondentes.  
 
- Dado que tem as informações de um vestido feminino longo com os seguintes dados:
+ Dado que existem os seguintes produtos:
+
 | # | category | gender | type | subtype | name | modelo | tamanho | cor | corte | tipoTecido | marca | classification |
 |---|-------------|-----------|----------|----------|-----------------------------|-------------|----------|----------|-------------|-------------|--------------|
 | 1 | Roupas | Feminino | Vestido | Longo | Vestido Azul Elegante | Sereia | — | Azul | Saia solta | — | — | Adulto |
