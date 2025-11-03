@@ -262,7 +262,7 @@ Como atendente ou administrador, quero alterar o status de um pedido, para acomp
 - Pedido quitado não pode ser cancelado.
 - pedido com valor pago informado mas com status "não quitado" podem ser marcados como cancelado.
 
-**Critérios de Aceitação (formato BDD)**  
+**Critérios de Aceitação**  
 - **Dado** que o pedido não está quitado, **quando** o atendente tentar marcar como entregue, **então** o sistema deve solicitar confirmação.  
 - **Dado** que o pedido é quitado, **quando** tentar cancelar, **então** o sistema deve impedir e exibir mensagem.  
 
