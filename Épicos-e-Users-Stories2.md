@@ -21,7 +21,7 @@ Como administrador, quero cadastrar novos usuários com seus perfis de acesso, p
 - **Dado** que os campos obrigatórios estão preenchidos, **quando** o administrador salvar, **então** o sistema deve registrar o novo usuário com o perfil informado, nome de usuário, e-mail, senha e definir como ativo ou inativo. 
 - **Dado** que o cadastro foi concluído, **quando** o administrador acessar a listagem de usuários, **então** o novo usuário deve aparecer com seu tipo de perfil, nome de usuário e e-mail e se está ativo ou inativo.
 ---
-### **US01.01 – listar Usuários**  
+### **US01.02 – listar Usuários**  
 **Critério de Prioridade:** 🟡 Média  
 **Descrição:**  
 Como administrador, quero listar usuários com seus perfis de acesso cadastrados para acompanhar quem pode acessar o sistema.  
@@ -34,7 +34,7 @@ Como administrador, quero listar usuários com seus perfis de acesso cadastrados
 
 ---
 
-### **US01.02 – Editar Usuário**  
+### **US01.03 – Editar Usuário**  
 **Critério de Prioridade:** 🟡 Média  
 **Descrição:**  
 Como administrador, quero editar os dados de um usuário existente, para atualizar informações de login, senha ou tipo de perfil.  
@@ -49,7 +49,7 @@ Como administrador, quero editar os dados de um usuário existente, para atualiz
 
 ---
 
-### **US01.03 – Desativar Usuário**  
+### **US01.04 – Desativar Usuário**  
 **Critério de Prioridade:** 🟡 Média  
 **Descrição:**  
 Como administrador, quero desativar usuários que não devem mais ter acesso ao sistema, para manter a segurança e o controle de acessos.  
@@ -64,7 +64,7 @@ Como administrador, quero desativar usuários que não devem mais ter acesso ao 
 
 ---
 
-### **US01.04 – Autenticar Usuário**  
+### **US01.05 – Autenticar Usuário**  
 **Critério de Prioridade:** 🔴 Alta  
 **Descrição:**  
 Como usuário do sistema, quero fazer login utilizando minhas credenciais, para acessar as funcionalidades conforme meu perfil.  
