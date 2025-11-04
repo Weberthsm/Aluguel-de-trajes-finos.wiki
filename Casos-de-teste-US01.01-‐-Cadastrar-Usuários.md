@@ -1,5 +1,3 @@
-## 🧪 Casos de Teste — Cadastro de Usuário
-
 ---
 
 ### 🧩 Caso de Teste 1.1 — Cadastrar Usuário com dados válidos
