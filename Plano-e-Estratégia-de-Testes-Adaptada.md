@@ -21,9 +21,9 @@
 |-------------|--------------------------------------|--------------|
 | US01.01     | Cadastrar Usuário                   | Baixo        |
 | US01.02     | Editar Usuário                      | Baixo        |
-| US01.03     | Consultar Usuário                   | Médio        |
-| US01.04     | Desativar Usuário                   | Médio        |
-| US01.05     | Autenticar Usuário                  | Médio        |
+| US01.03     | Consultar Usuário                   | baixo        |
+| US01.04     | Desativar Usuário                   | Baixo        |
+| US01.05     | Autenticar Usuário                  | baixo        |
 | US02.01     | Cadastrar Cliente                   | Alto         |
 | US02.02     | Editar Cliente                      | Médio        |
 | US02.03     | Consultar Cliente                   | Médio        |
