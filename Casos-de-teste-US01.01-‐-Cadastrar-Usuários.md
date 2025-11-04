@@ -1,5 +1,3 @@
- Cadastrar Usuários
-
 ### Caso de Teste 1.1 —  Cadastrar Usuário com dados válidos
 **Prioridade:** Alta | **Rastreabilidade:** US01.01
 
@@ -15,7 +13,6 @@
 
 -- 
 
- Cadastrar Usuários
 
 ### Caso de Teste 1.1 — Não permitir Cadastrar Usuário com  email já existente.
 **Prioridade:** Alta | **Rastreabilidade:** US01.01
@@ -47,6 +44,4 @@
 - **Então** o sistema retorna status 400.
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.
-
-
 
