@@ -19,7 +19,7 @@ Como administrador, quero cadastrar novos usuários com seus perfis de acesso, p
 **Critérios de Aceitação**  
 - **Dado** que o administrador está logado, **quando** cadastrar um novo usuário, **então** o sistema deve validar se o login já existe e não permitir cadastro duplicado.  
 - **Dado** que os campos obrigatórios estão preenchidos, **quando** o administrador salvar, **então** o sistema deve registrar o novo usuário com o perfil informado, nome de usuário, e-mail, senha e definir como ativo ou inativo. 
-- **Dado** que o cadastro foi concluído, **quando** o administrador acessar a listagem de usuários, **então** o novo usuário deve aparecer com seu tipo de perfil, nome de usuário e e-mail e se está ativo ou inativo.
+
 ---
 ### **US01.02 – listar Usuários**  
 **Critério de Prioridade:** 🟡 Média  
