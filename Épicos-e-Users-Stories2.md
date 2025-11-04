@@ -14,7 +14,8 @@ Como administrador, quero cadastrar novos usuários com seus perfis de acesso, p
 
 **Regras de Negócio**  
 - Apenas administradores podem cadastrar novos usuários.
-- O e-mail e nome de usuário devem ser únicos 
+- O e-mail de usuário devem ser único
+- O nome de usuário devem ser único
 - Perfis disponíveis: Administrador, Atendente e Alfaiate.  
 
 **Critérios de Aceitação**  
