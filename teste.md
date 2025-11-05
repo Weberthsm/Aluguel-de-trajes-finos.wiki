@@ -9,5 +9,5 @@
 
 | ID do Caso | Data       | Versão / Sprint | Ambiente | Resultado   | Evidência      |
 |-------------|------------|----------------|-----------|--------------|----------------|
-| 1.1         | 31/10/2025 | Sprint 5       | Swagger   | ✅ Sucesso   | <sub><img alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" />  </sub> |
+| 1.1         | 31/10/2025 | Sprint 5       | Swagger   | ✅ Sucesso   | <sub><img src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" />  </sub> |
 
