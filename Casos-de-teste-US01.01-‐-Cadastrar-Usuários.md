@@ -8,7 +8,7 @@
 **Passos:**  
 - **Dado** que estou logado como Administrador  
 - **Quando** envio `POST /users` com `username`, `email`, `role`,`password` e `active` válidos  
-- **Então** o sistema deve cadastrar o usuário e retornar status 201 e os dados cadastrados, exceto o password.
+- **Então** deve cadastrar o usuário e retornar status 201 e os dados cadastrados, exceto o password.
 
 
 
@@ -25,7 +25,7 @@
 **Passos:**  
 - **Dado** que estou logado como Administrador  
 - **Quando** envio `POST /users` com `email` já existente e demais dados `username`, `role`,`password` e `active` válidos  
-- **Então** o sistema deve retornar 400 ao tentar cadastrar usuário com username já existente.  
+- **Então** deve retornar 400 ao tentar cadastrar usuário com email já existente.  
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
@@ -40,7 +40,7 @@
 **Passos:**  
 - **Dado** que estou logado como Administrador  
 - **Quando** envio `POST /users` com `username`, já existente e demais dados `email`, `role`,`password` e `active` válidos  
-- **Então** o sistema retorna status 400.  
+- **Então** deve retornar 400 ao tentar cadastrar usuário com username já existente.
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
