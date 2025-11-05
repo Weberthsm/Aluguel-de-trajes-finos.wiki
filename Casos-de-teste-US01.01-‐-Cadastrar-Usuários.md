@@ -16,7 +16,9 @@
 
 | Resposta da API|
 |-----------|
-| ![alt](url) |
+| 
+<img width="1750" height="250" alt="image" src="https://github.com/user-attachments/assets/2302907c-cc87-4922-b044-0b630b642d22" />
+|
 
 
 
