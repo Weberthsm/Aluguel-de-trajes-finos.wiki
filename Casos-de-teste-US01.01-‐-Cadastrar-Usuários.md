@@ -69,7 +69,7 @@
 | 1.2         | 05/11/2025 | Sprint 1       | Sucesso   | <sub><img src="https://github.com/user-attachments/assets/d8e5ba70-4816-4990-b4e3-1aab5dd7b4db" />  </sub> |
 | 1.3         | 05/11/2025 | Sprint 1       | ❌ Falha  | <sub><img src="https://github.com/user-attachments/assets/abf11915-3f8a-41cb-8a19-68833679dc6d" /> </sub> |
 | 1.4         | 05/11/2025 | Sprint 1       | ❌ Falha  | <sub> 
-<img width="1326" height="468" alt="image" src="https://github.com/user-attachments/assets/e44e3209-ccf1-4d86-9886-c4abf692829d" />
+<img src="https://github.com/user-attachments/assets/e44e3209-ccf1-4d86-9886-c4abf692829d" />
 </sub> |
 
 
