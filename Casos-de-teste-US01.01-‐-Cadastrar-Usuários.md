@@ -45,6 +45,21 @@
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
 ---
+---
+
+### Caso de Teste 1.4 — Não enviar nenhum dos dados obrigatórios.
+**Prioridade:** Alta | **Rastreabilidade:** US01.01  
+
+**Pré-condições:** —   Estar autenticado como Administrador  
+
+**Passos:**  
+- **Dado** que estou logado como Administrador  
+- **Quando** envio `POST /users` faltando todos os dados obrigatórios username`, `email`, `role`,`password` e `active` 
+- **Então** deve retornar 400 ao tentar cadastrar usuário enviando body vazio.
+
+**Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando obrigatoriedade dos campos.  
+
+---
 
 ### Evidências de Execução: US01.01 - Cadastro de Usuário
 
@@ -53,5 +68,9 @@
 | 1.1         | 05/11/2025 | Sprint 5       | Sucesso   | <sub><img src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" />  </sub> |
 | 1.2         | 05/11/2025 | Sprint 1       | Sucesso   | <sub><img src="https://github.com/user-attachments/assets/d8e5ba70-4816-4990-b4e3-1aab5dd7b4db" />  </sub> |
 | 1.3         | 05/11/2025 | Sprint 1       | ❌ Falha  | <sub><img src="https://github.com/user-attachments/assets/abf11915-3f8a-41cb-8a19-68833679dc6d" /> </sub> |
+| 1.4         | 05/11/2025 | Sprint 1       | ❌ Falha  | <sub> 
+<img width="1326" height="468" alt="image" src="https://github.com/user-attachments/assets/e44e3209-ccf1-4d86-9886-c4abf692829d" />
+</sub> |
+
 
 
