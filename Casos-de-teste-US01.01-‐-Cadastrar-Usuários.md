@@ -17,7 +17,7 @@
 | Resposta da API|
 |-----------|
 | 
-<img width="1750" height="250" alt="image" src="https://github.com/user-attachments/assets/2302907c-cc87-4922-b044-0b630b642d22" />
+<img width="1567" height="231" alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" />
 |
 
 
