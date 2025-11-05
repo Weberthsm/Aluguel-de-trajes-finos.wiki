@@ -14,6 +14,13 @@
 
 **Pós-condição:** Usuário criado com sucesso  
 
+| Resposta da API|
+|-----------|
+| ![alt](url) |
+
+
+
+
 ---
 
 ### Caso de Teste 1.2 — Não permitir Cadastrar Usuário com  email já existente.
