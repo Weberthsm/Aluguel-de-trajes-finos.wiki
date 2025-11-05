@@ -14,14 +14,6 @@
 
 **Pós-condição:** Usuário criado com sucesso  
 
-| Resposta da API|
-|-----------|
-| 
-<img width="1567" height="231" alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" />
-|
-
-
-
 
 ---
 
@@ -59,3 +51,13 @@
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
 ---
+
+
+## Evidências de Execução: US01.01 - Cadastro de Usuário
+
+| ID do Caso | Data | Versão / Sprint |  Resultado | Evidência |
+|-------------|------|-----------------|------------|------------|------------|
+| 1.1 | 05/10/2025 | Sprint 1 | ✅ Sucesso | <img width="1567" height="231" alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" /> |
+
+
+
