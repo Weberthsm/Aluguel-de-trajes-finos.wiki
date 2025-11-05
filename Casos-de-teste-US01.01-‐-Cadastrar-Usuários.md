@@ -33,9 +33,24 @@
 **Passos:**  
 - **Dado** que estou logado como Administrador  
 - **Quando** envio `POST /users` com `email` já existente e demais dados `username`, `role`,`password` e `active` válidos  
-- **Então** o sistema retorna status 400.  
+- **Então** o sistema deve retornar 400 ao tentar cadastrar usuário com username já existente.  
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
+
+| Requisição na API|
+|-----------|
+| 
+<img width="1072" height="288" alt="image" src="https://github.com/user-attachments/assets/b75232f3-00de-4b19-a8b9-715b67fb3bbe" />
+
+|
+
+
+| Resposta da API|
+|-----------|
+| 
+<img width="1588" height="166" alt="image" src="https://github.com/user-attachments/assets/daee9635-4a72-453a-8cbb-2ebad8f9828f" />
+
+|
 
 ---
 
