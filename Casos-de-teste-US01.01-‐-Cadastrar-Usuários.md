@@ -8,7 +8,9 @@
 **Passos:**  
 - **Dado** que estou logado como Administrador  
 - **Quando** envio `POST /users` com `username`, `email`, `role`,`password` e `active` válidos  
-- **Então** o sistema cadastra o usuário e retorna os dados, exceto o password.  
+- **Então** o sistema deve cadastrar o usuário e retornar status 201 e os dados cadastrados, exceto o password.
+
+
 
 **Pós-condição:** Usuário criado com sucesso  
 
