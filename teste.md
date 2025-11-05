@@ -2,4 +2,4 @@
 
 | ID do Caso | Data | Versão / Sprint |  Resultado | Evidência |
 |-------------|------|-----------------|------------|------------|------------|
-| 1.1 | 05/10/2025 | Sprint 1 | ✅ Sucesso | <img width="800" height="231" alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" /> |
+| 1.1 | 05/10/2025 | Sprint 1 | ✅ Sucesso | <img width="400" height="231" alt="image" src="https://github.com/user-attachments/assets/75c3beb6-ecb1-40a5-9a53-7e9cdeee9bec" /> |
