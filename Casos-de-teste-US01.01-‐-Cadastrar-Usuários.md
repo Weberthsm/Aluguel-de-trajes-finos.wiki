@@ -37,18 +37,10 @@
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
-| Requisição na API|
-|-----------|
-| 
-<img width="1072" height="288" alt="image" src="https://github.com/user-attachments/assets/b75232f3-00de-4b19-a8b9-715b67fb3bbe" />
-
-|
-
-
 | Resposta da API|
 |-----------|
 | 
-<img width="1588" height="166" alt="image" src="https://github.com/user-attachments/assets/daee9635-4a72-453a-8cbb-2ebad8f9828f" />
+<img width="1322" height="513" alt="image" src="https://github.com/user-attachments/assets/d8e5ba70-4816-4990-b4e3-1aab5dd7b4db" />
 
 |
 
