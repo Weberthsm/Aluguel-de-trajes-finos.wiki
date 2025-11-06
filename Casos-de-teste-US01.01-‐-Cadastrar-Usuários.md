@@ -45,7 +45,6 @@
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o email já está cadastrado.  
 
 ---
----
 
 ### Caso de Teste 1.4 — Não enviar nenhum dos dados obrigatórios.
 **Prioridade:** Alta | **Rastreabilidade:** US01.01  
@@ -58,6 +57,19 @@
 - **Então** deve retornar 400 ao tentar cadastrar usuário enviando body vazio.
 
 **Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando obrigatoriedade dos campos.  
+---
+
+### Caso de Teste 1.5 — Perfil não autorizado tentando criar usuário.
+**Prioridade:** Alta | **Rastreabilidade:** US01.01  
+
+**Pré-condições:** —   Estar autenticado com usuário diferente de Administrador  
+
+**Passos:**  
+- **Dado** que estou logado como atendente
+- **Quando** envio `POST /users` faltando todos os dados obrigatórios username`, `email`, `role`,`password` e `active` válidos
+- **Então** deve retornar 403 ao tentar cadastrar usuário com perfil não autorizado.
+
+**Pós-condição:**  Não criar Usuário. emitir mensagem de alerta informando que o acesso ao recurso foi negado.  
 
 ---
 
@@ -70,5 +82,10 @@
 | 1.2         | 05/11/2025 | Sprint 1       | Sucesso   | <sub><img src="https://github.com/user-attachments/assets/d8e5ba70-4816-4990-b4e3-1aab5dd7b4db" />  </sub> |
 | 1.3         | 05/11/2025 | Sprint 1       | ❌ Falha  | <sub><img src="https://github.com/user-attachments/assets/abf11915-3f8a-41cb-8a19-68833679dc6d" /> </sub> |
 | 1.4         | 05/11/2025 | Sprint 1       | Sucesso | <sub> <img src="https://github.com/user-attachments/assets/e44e3209-ccf1-4d86-9886-c4abf692829d" /> </sub> |
+| 1.5         | 05/11/2025 | Sprint 1       | Sucesso | <sub> <img src="https://github.com/user-attachments/assets/f2aaf013-e2f2-4f68-9e2a-3d843b095fb7" /> </sub> |
+
+
+
+
 
 
