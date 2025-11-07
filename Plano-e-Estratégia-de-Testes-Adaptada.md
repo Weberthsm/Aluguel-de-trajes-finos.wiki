@@ -20,9 +20,9 @@
 | **Código** | **Descrição**                        | **Esforço** |
 |-------------|--------------------------------------|--------------|
 | US01.01     | Cadastrar Usuário                   | Baixo        |
-| US01.02     | Editar Usuário                      | Baixo        |
-| US01.03     | Consultar Usuário                   | baixo        |
-| US01.04     | Desativar Usuário                   | Baixo        |
+| US01.02     | Listar Usuário                      | Baixo        |
+| US01.03     | Editar Usuário                      | Baixo        |
+| US01.04     | Desativar Usuário                   | baixo        |
 | US01.05     | Autenticar Usuário                  | baixo        |
 | US02.01     | Cadastrar Cliente                   | Alto         |
 | US02.02     | Editar Cliente                      | Médio        |
@@ -43,8 +43,31 @@
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|-----------|--------------------|---------|
-| 1  | Validar que usuário com dados válidos é cadastrado | **201 - Usuário cadastrado** | API |
-| 2  | Validar que usuário com dados inválidos não é cadastrado | **400 - Usuário não cadastrado** | API |
+| 1  |  Validar que administradores podem cadastrar usuários com dados válidos   | **201 - Usuário é cadastrado e deve exibir mensagem de confirmação do cadastro** | API |
+| 2  | Validar que usuário com dados inválidos não é cadastrado | **400 - Usuário não é cadastrado e deve informar que os dados estão inválidos** | API |
+| 3  | Email deve ser único| **400 - Usuário não é cadastrado e deve informar que e-mail já está em uso** | API |
+| 4  | Email deve ter formato válido| **400 - Usuário não cadastrado e deve informar que o formato do e-mail está inválido** | API |
+| 5  | Nome do usuário deve ser único | **400 -  Usuário não é cadastrado e deve informar que nome de usuário já está em uso** | API |
+| 6 | Validar que perfis diferente de administradores não podem cadastrar usuários| **403 - acesso negado e deve informar que o aceso não foi autorizado** | API |
+
+
+---
+
+### US01.02 - Listar Usuários
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|-----------|--------------------|---------|
+| 1  | Validar que listou usuários com respectivos dados para o administrador| **200 - deve listar os dados solicitados** | API |
+| 2  | Validar que usuários diferentes de administradores não podem listar usuários| **403 - deve ter o acesso negado e informar que o aceso não foi autorizado** | API |
+
+---
+
+### US01.02 - Editar Usuário
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|-----------|--------------------|---------|
+| 1  | Validar que usuários diferentes de administradores não podem editar usuários| **403 - deve ter o acesso negado e informar que o aceso não foi autorizado** | API |
+| 2  | Validar que e-mail e username continuam únicos, dados desejados foram atualizados e o histórico de auditoria gravados após salvar alterações| **200 - deve informar que os dados foram atualizados** | API |
 
 ---
 
@@ -52,29 +75,77 @@
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|-----------|--------------------|---------|
-| 1  | Validar que usuário inativo não pode fazer login | **403 - Acesso negado** | API |
-| 2  | Validar que usuários ativos podem fazer login | **200 - Login permitido** | API |
+| 1  | Validar que usuário inativo não faz login  | **403 - Acesso negado e não deve receber token** | API |
+| 2  | Validar que usuários ativos podem fazer login | **200 - Login permitido e deve receber token jwt** | API |
 
 ---
+
+### US01.04 - Autenticar Usuário
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|-----------|--------------------|---------|
+| 1  | Login com dados obrigatórios ausentes ou inválidos| **400 - Não recebe token e deve orientar o usuário informar os dados necessários** | API |
+| 2  | Login com  token expirado| **401 - Não recebe tokem e deve indicar  que o token está expirado ** | API |
+| 2  | Login com usuário inexistente | **401 - Não recebe tokem e deve indicar que as credenciais são inválidas** | API |
+
+---
+
+### US02.01 - Cadastrar Cliente
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|-----------|--------------------|---------|
+| 1  | Validar que usuários diferentes de administradores e atendentes **não** podem cadastrar clientes| **403 - acesso negado e informar que o aceso não foi autorizado** | API |
+| 2  | Validar que administradores e atendentes podem cadastrar clientes| **201 - deve informar que cliente foi cadastrado ** | API |
+| 3  | Validar que não permite criar cliente com dados obrigatórios ausentes ou inválidos| **400 - cliente não cadastrado e deve informar que os dados estão inválidos apresentando quais são os dados obrigatórios** | API |
+| 4  | Validar que não permite criar cliente com cpf ou CNPJ inválidos| **400 - cliente não cadastrado e deve informar que o CPF ou CNPJ é inválido** | API |
+| 5  | Validar que não permite criar cliente com cadastro duplicado considerando cpf ou CNPJ | **400 - cliente não cadastrado e deve informar que CPF ou CNPJ já está em uso** | API |
+| 6  | Validar Campo “número” deve aceitar apenas números inteiros | **400 - cliente não cadastrado e deve informar que deve preencher o número** | API |
+| 7  | Validar que campo “número” deve aceitar “S/N” apenas quando especificar que o endereço é sem número. | **400 - cliente não é cadastrado quando não marcar a flag indicando que não tem número** | API |
+| 8  | Validar que é possível adicionar múltiplos telefones | **O sistema deve cadastrar quantos números de telefones desejar** | API |
+| 9  | Validar que CEP está seguindo o padrão XXXXX-XXX.(Gravação ou exibição?)| **400 - cliente não cadastrado caso não esteja dentro do padrão desejado** | API |
+| 10  | Validar que Clientes podem ser marcados como ativos/inativos| ** O sistema deve permitir cadastrar clientes ativos e inativos** | API |
+
+---
+
+### US04.01 - Cadastrar produto
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|-----------|--------------------|---------|
+| 1  | Validar que usuários diferentes de administradores **não** podem cadastrar produtos| **403 - acesso negado e informar que o acesso não foi autorizado** | API |
+| 2  | Validar que usuários administradores **podem cadastrar produtos** ao informar dados válidos|**201 - deve retornar todos os dados fornecidos e informar que produto foi cadastrado**  | API |
+| 3  | Validar que Não deve cadastrar produtos duplicados, com nome, categoria e subcategoria iguais|**400 ou 409 - deve informar que o produto já está cadastrado**  | API |
+| 3  | Validar que sistema é flexível e permite atributos variáveis do produto onde um um produto pode ter diferentes características entre si. Ex: Tamanho, Cor, Tecido, Modelo, Corte, Marca|**deve cadastrar e retornar o produto e seus respectivos atributos informados de acordo com cada produto**  | API |
+
 
 ### US04.01 - Cadastrar Pedido
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|-----------|--------------------|---------|
-| 1  | Cadastrar pedido com usuário válido | **201 - Pedido cadastrado** | API |
-| 2  | Cadastrar pedido com usuário inexistente | **404 - Usuário não encontrado** | API |
-| 3  | Cadastrar pedido com produto inválido | **400 - Produto inválido** | API |
+| 1  | validar que o número do pedido é gerado automaticamente | **deve gerar automaticamente o número do pedido ao salvá-lo **  | API |
+| 2  | Cadastrar pedido com usuário e todos os dados do pedido, obrigatórios e não obrigatórios válidos | **201 - deve informar que pedido foi cadastrado**  | API |
+| 3  | Validar que **não** permite cadastrar pedido com produto inválido | **400 - indicar que produto específico não existe** | API |
+| 4  | Validar que O pedido pode receber um valor maior que zero e não ser obrigado a definir como quitado. | **400 - indicar que produto específico não existe** | API |
+| 5  | Validar que O pedido pode ser criado sem obrigar definir um valor pago. | **deve cadastrar o pedido mesmo sem definir uma valor pago** | API |
+| 6  | Validar que O pedido pode ser criado e definido como quitado desde que informe um valor pago maior que zero| **consegir definir como quitado** | API |
+| 7 | Validar que Um cliente inativo não pode ser vinculado em um pedido| **não permitir cadastrar um pedido para um cliente inativo** | API |
+
 
 ---
 
 ## 4. Missões de Teste Exploratório
 
-- **Missão 1:** Explorar o fluxo de cadastro de usuários e produtos e autenticação de usuários, validando mensagens e respostas de status e autorização.
-- **Missão 2:** Explorar o fluxo de criação de pedidos com diferentes produtos e usuários (ativos/inativos, atendentes, admin e alfaiate).
+
+**Explore** o cadastro de pedidos<br>
+**Com** Heurísticas de Sabedoria em Testes baseadas no material da Test Obsessed, Test Heuristics Cheat Sheet Heuristics & Frameworks, com ideias de Elisabeth Hendrickson, James Lyndsay, and Dale Emery 
+**Para** descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios
+
+**Explore** o fluxo de cadastro de usuários, produtos, pedidos e autenticação de usuários<br>
+**Com**  a Heurística Errors "E do VADER"<br>
+**Para** validar mensagens e respostas de status e autorização.
 
 ---
 
-## 5. Testes Não-Funcionais
+## 5. Testes Não Funcionais
 
 | Tipo | Teste | Resultado Esperado |
 |------|--------|--------------------|
@@ -96,10 +167,10 @@
 
 | Dado | Tipo | Responsável | Status |
 |------|------|--------------|--------|
-| Usuário ativo | Massa de teste | Weberth(QA)|Em criação  |
-| Usuário inativo | Massa de teste | Weberth(QA)| Em criação |
-| Pedido válido | Massa de teste | Weberth(QA) | ⏳ Em criação |
-| Pedido inválido (produto inexistente) | Massa de teste | Weberth(QA) | ⏳ Em criação |
+| Usuário ativo | Massa de teste | Weberth(QA)|Criado  |
+| Usuário inativo | Massa de teste | Weberth(QA)| Criado |
+| Pedido válido | Massa de teste | Weberth(QA) | Criado |
+| Pedido inválido (produto inexistente) | Massa de teste | Weberth(QA) | Em criação |
 
 ---
 
