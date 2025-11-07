@@ -139,9 +139,6 @@
 **Com** Heurísticas de Sabedoria em Testes baseadas no material da Test Obsessed, Test Heuristics Cheat Sheet Heuristics & Frameworks, com ideias de Elisabeth Hendrickson, James Lyndsay, and Dale Emery 
 **Para** descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios
 
-**Explore** o fluxo de cadastro de usuários, produtos, pedidos e autenticação de usuários<br>
-**Com**  a Heurística Errors "E do VADER"<br>
-**Para** validar mensagens e respostas de status e autorização.
 
 ---
 
@@ -170,13 +167,17 @@
 | Usuário ativo | Massa de teste | Weberth(QA)|Criado  |
 | Usuário inativo | Massa de teste | Weberth(QA)| Criado |
 | Pedido válido | Massa de teste | Weberth(QA) | Criado |
-| Pedido inválido (produto inexistente) | Massa de teste | Weberth(QA) | Em criação |
+| Pedido inválido (produto inexistente) | Massa de teste | Weberth(QA) | Criado  |
 
 ---
 
 ## 8. Defeitos Conhecidos
 
-| ID | Defeito | Camada |
-|----|----------|---------|
-| | | API |
-| | | API |
+| ID   | Defeito                                      | Camada |
+|------|----------------------------------------------|---------|
+| 001  | Mensagens de erros genéricas     | API     |
+| 002  | Exceções  não tratadas            | API     |
+| 003  | Aceita e-mail com formato inválido            | API     |
+| 004  | Aceita nome de usuário duplicado            | API     |
+| 005  | Aceita pedidos duplicados            | API     |
+| 006  | Aceita cadastro de clientes duplicados          | API     |
