@@ -39,6 +39,11 @@ Todos os defeitos encontrados durante os testes são registrados e acompanhados 
 O projeto utiliza **GitHub Actions** para execução automatizada dos testes, com geração de relatórios **Mochawesome** a cada novo push de código.  
 👉 [Ver Execuções e Relatórios](https://github.com/Weberthsm/Aluguel-de-trajes-finos/actions)
 
+                                           ### 📝 Observação
+A execução do **CI** está correta, mesmo que o status final apareça como **erro**.  
+Isso acontece porque um dos testes identificou uma **falha real na aplicação** que precisa ser corrigida na **API**.  
+Portanto, os testes estão corretos — o status de erro indica apenas que a aplicação apresentou um problema.
+
 ---
 
 ## 💻 Código da Aplicação
