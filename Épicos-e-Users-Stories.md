@@ -160,7 +160,7 @@ Como administrador, quero cadastrar produtos com suas categorias e característi
 Cadastrar vestido feminino longo
 
   Dado que eu tenho as informações de um vestido feminino longo com os seguintes dados:
-   | Category | Gender   | Type   | Subtype | Name                  | Modelo | Cor  | Corte      | Classification |
+   | Categoria | Gênero   | Tipo   | Subtipo | Nome                  | Modelo | Cor  | Corte      | Classificação |
 |-----------|----------|--------|---------|------------------------|--------|------|-------------|----------------|
 | Roupas    | Feminino | Vestido| Longo   | Vestido Azul Elegante  | Sereia | Azul | Saia solta | Adulto         |
 
@@ -171,7 +171,7 @@ Cadastrar acessório feminino (bolsa)
 
   Dado que eu tenho as informações de uma bolsa feminina com os seguintes dados:
 
-| Category   | Gender   | Type  | Name            | Cor     | Marca | Classification |
+| Categoria   | Gênero   | Tipo  | Nome            | Cor     | Marca | Classificação |
 |-------------|----------|-------|-----------------|---------|--------|----------------|
 | Acessórios  | Feminino | Bolsa | Clutch Dourada  | Dourado | Luxo   | Adulto         |
 
@@ -183,7 +183,7 @@ Cadastrar acessório feminino (bolsa)
 
   Dado que eu tenho as informações de uma calça masculina com os seguintes dados:
 
-| Category | Gender    | Type  | Name               | Tamanho | Cor   | Tipo de Tecido | Classification |
+| Categoria | Gênero    | Tipo  | Nome               | Tamanho | Cor   | Tipo de Tecido | Classificação |
 |-----------|-----------|-------|--------------------|----------|-------|----------------|----------------|
 | Roupas    | Masculino | Calça | Calça Social Preta | 42       | Preto | Gabardine      | Adulto         |
 
@@ -211,7 +211,7 @@ do produto.
 
  Dado que existem os seguintes produtos:
 
-| # | Category    | Gender    | Type       | Subtype | Name                        | Modelo   | Tamanho | Cor       | Corte       | Tipo de Tecido | Marca      | Classification |
+| # | Categoria    | Gênero    | Tipo       | Subtipo | Nome                        | Modelo   | Tamanho | Cor       | Corte       | Tipo de Tecido | Marca      | Classificação |
 |---|--------------|-----------|------------|----------|-----------------------------|-----------|----------|-----------|-------------|----------------|-------------|----------------|
 | 1 | Roupas       | Feminino  | Vestido    | Longo    | Vestido Azul Elegante       | Sereia    | —        | Azul      | Saia solta  | —              | —           | Adulto         |
 | 2 | Roupas       | Feminino  | Vestido    | Curto    | Vestido Vermelho Festa      | Evasê     | —        | Vermelho  | Acinturado  | —              | —           | Adulto         |
