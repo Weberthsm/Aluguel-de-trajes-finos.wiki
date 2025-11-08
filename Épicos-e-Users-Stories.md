@@ -183,8 +183,10 @@ Cadastrar acessório feminino (bolsa)
 
   Dado que eu tenho as informações de uma calça masculina com os seguintes dados:
 
-    | category   | gender   | type   | name               | tamanho | cor   | tipoTecido | classification |
-    | Roupas     | Masculino| Calça  | Calça Social Preta  | 42      | Preto | Gabardine  | Adulto         |
+| Category | Gender    | Type  | Name               | Tamanho | Cor   | Tipo de Tecido | Classification |
+|-----------|-----------|-------|--------------------|----------|-------|----------------|----------------|
+| Roupas    | Masculino | Calça | Calça Social Preta | 42       | Preto | Gabardine      | Adulto         |
+
 
   Quando eu enviar os dados para o sistema
   Então o sistema deve cadastrar a calça com sucesso e retornar os dados da calça cadastrada
