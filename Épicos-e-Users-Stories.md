@@ -160,8 +160,10 @@ Como administrador, quero cadastrar produtos com suas categorias e característi
 Cadastrar vestido feminino longo
 
   Dado que eu tenho as informações de um vestido feminino longo com os seguintes dados:
-    | category   | gender  | type   | subtype | name                  | modelo | cor   | corte     | classification |
-    | Roupas     | Feminino| Vestido| Longo   | Vestido Azul Elegante  | Sereia| Azul  | Saia solta| Adulto         |
+   | Category | Gender   | Type   | Subtype | Name                  | Modelo | Cor  | Corte      | Classification |
+|-----------|----------|--------|---------|------------------------|--------|------|-------------|----------------|
+| Roupas    | Feminino | Vestido| Longo   | Vestido Azul Elegante  | Sereia | Azul | Saia solta | Adulto         |
+
   Quando eu enviar os dados para o sistema
   Então o sistema deve cadastrar o vestido com sucesso e retornar os dados do vestido cadastrado
 
@@ -169,8 +171,10 @@ Cadastrar acessório feminino (bolsa)
 
   Dado que eu tenho as informações de uma bolsa feminina com os seguintes dados:
 
-    | category   | gender  | type  | name              | cor     | marca  | classification |
-    | Acessórios | Feminino| Bolsa | Clutch Dourada    | Dourado | Luxo   | Adulto         |
+| Category   | Gender   | Type  | Name            | Cor     | Marca | Classification |
+|-------------|----------|-------|-----------------|---------|--------|----------------|
+| Acessórios  | Feminino | Bolsa | Clutch Dourada  | Dourado | Luxo   | Adulto         |
+
 
   Quando eu enviar os dados para o sistema
   Então o sistema deve cadastrar a bolsa com sucesso e retornar os dados da bolsa cadastrada
@@ -205,17 +209,18 @@ do produto.
 
  Dado que existem os seguintes produtos:
 
-| # | category | gender | type | subtype | name | modelo | tamanho | cor | corte | tipoTecido | marca | classification |
-|---|-------------|-----------|----------|----------|-----------------------------|-------------|----------|----------|-------------|-------------|--------------|
-| 1 | Roupas | Feminino | Vestido | Longo | Vestido Azul Elegante | Sereia | — | Azul | Saia solta | — | — | Adulto |
-| 2 | Roupas | Feminino | Vestido | Curto | Vestido Vermelho Festa | Evasê | — | Vermelho | Acinturado | — | — | Adulto |
-| 3 | Roupas | Feminino | Vestido | Midi | Vestido Floral Primavera | Trapézio | — | Floral | Reto | — | — | Adulto |
-| 4 | Roupas | Masculino | Calça | — | Calça Social Preta | — | 42 | Preto | — | Gabardine | — | Adulto |
-| 5 | Roupas | Masculino | Calça | — | Calça Jeans Azul Escuro | — | 44 | Azul | Reta | Jeans | — | Adulto |
-| 6 | Roupas | Masculino | Calça | — | Calça Chino Bege | — | 40 | Bege | Slim | Sarja | — | Adulto |
-| 7 | Acessórios | Feminino | Bolsa | — | Clutch Dourada | — | — | Dourado | — | — | Luxo | Adulto |
-| 8 | Acessórios | Feminino | Bolsa | — | Bolsa Tote Preta Clássica | — | — | Preto | — | Elegance | Luxo | Adulto |
-| 9 | Acessórios | Feminino | Bolsa | — | Bolsa Transversal Nude | — | — | Nude | — | UrbanChic | Luxo | Adulto |
+| # | Category    | Gender    | Type       | Subtype | Name                        | Modelo   | Tamanho | Cor       | Corte       | Tipo de Tecido | Marca      | Classification |
+|---|--------------|-----------|------------|----------|-----------------------------|-----------|----------|-----------|-------------|----------------|-------------|----------------|
+| 1 | Roupas       | Feminino  | Vestido    | Longo    | Vestido Azul Elegante       | Sereia    | —        | Azul      | Saia solta  | —              | —           | Adulto         |
+| 2 | Roupas       | Feminino  | Vestido    | Curto    | Vestido Vermelho Festa      | Evasê     | —        | Vermelho  | Acinturado  | —              | —           | Adulto         |
+| 3 | Roupas       | Feminino  | Vestido    | Midi     | Vestido Floral Primavera    | Trapézio  | —        | Floral    | Reto        | —              | —           | Adulto         |
+| 4 | Roupas       | Masculino | Calça      | —        | Calça Social Preta          | —         | 42       | Preto     | —           | Gabardine      | —           | Adulto         |
+| 5 | Roupas       | Masculino | Calça      | —        | Calça Jeans Azul Escuro     | —         | 44       | Azul      | Reta        | Jeans          | —           | Adulto         |
+| 6 | Roupas       | Masculino | Calça      | —        | Calça Chino Bege            | —         | 40       | Bege      | Slim        | Sarja          | —           | Adulto         |
+| 7 | Acessórios   | Feminino  | Bolsa      | —        | Clutch Dourada              | —         | —        | Dourado   | —           | —              | Luxo        | Adulto         |
+| 8 | Acessórios   | Feminino  | Bolsa      | —        | Bolsa Tote Preta Clássica   | —         | —        | Preto     | —           | Elegance       | Luxo        | Adulto         |
+| 9 | Acessórios   | Feminino  | Bolsa      | —        | Bolsa Transversal Nude      | —         | —        | Nude      | —           | UrbanChic      | Luxo        | Adulto         |
+
 
 
   Quando enviar os filtros Roupas, Feminino, Vestido e Azul 
