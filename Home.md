@@ -1,6 +1,6 @@
 # 👗 Aluguel de Trajes Finos
 
-Bem-vindo à documentação do sistema **Aluguel de Trajes Finos**, desenvolvido para gerenciar o aluguel de roupas, acessórios e contratos de locação.
+Bem-vindo à documentação do sistema **Aluguel de Trajes Finos**, desenvolvido para gerenciar o aluguel de roupas e acessórios.
 Aqui você encontra informações sobre as **User Stories**, **regras de negócio**, **testes**, **defeitos** e **integrações contínuas** do projeto.
 
 ---
